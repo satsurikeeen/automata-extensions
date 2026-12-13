@@ -1,0 +1,13 @@
+\begin{tikzpicture}[->,>=stealth,auto]
+\node[state,initial] (q0) at (0,0) {0};
+\node[state,accepting] (q1) at (3,0) {1};
+\node[state,accepting] (q2) at (6,0) {2};
+\node[state,accepting] (q3) at (9,0) {3};
+\path (q0) edge node {a} (q1);
+\path (q1) edge node {b} (q2);
+\path (q1) edge node {a} (q3);
+\path (q2) edge[loop above] node {b} (q2);
+\path (q2) edge[bend left] node {a} (q3);
+\path (q3) edge[bend left] node {b} (q2);
+\path (q3) edge[loop above] node {a} (q3);
+\end{tikzpicture}

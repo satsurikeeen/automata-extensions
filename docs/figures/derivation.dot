@@ -1,0 +1,17 @@
+digraph DerivationTree {
+    n0 [label="0"];
+    n1 [label="a"];
+    n0 -> n1;
+    n2 [label="1"];
+    n3 [label="b"];
+    n2 -> n3;
+    n4 [label="2"];
+    n5 [label="b"];
+    n4 -> n5;
+    n6 [label="2"];
+    n7 [label="ε"];
+    n6 -> n7;
+    n4 -> n6;
+    n2 -> n4;
+    n0 -> n2;
+}
